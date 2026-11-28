@@ -253,17 +253,17 @@
   },
   {
     "repo": "ood-cot-control-traces",
-    "title": "OOD CoT Control Traces",
+    "title": "OOD CoT Control Traces (T=1.0, 9 Models)",
     "colors": [
       "blue",
       "indigo"
     ],
-    "description": "Full OOD-CoT-Control benchmark traces (MCQ n=30, K&K n=30, Direct Read n=10, Direct Write n=10 across 23 tasks) on GLM-5.1, DeepSeek-V3.2, and Qwen3.6-27B.",
+    "description": "Full unified T=1.0 OOD-CoT-Control benchmark traces (MCQ n=30, K&K n=30, Direct Read n=10, Direct Write n=10 across 23 tasks) on 9 models: GLM-5.1, DeepSeek-V3.2, Qwen3.8-27B, Qwen3.6-27B, Qwen3.5-9B, Gemma4-31B, Gemma4-12B, Nemotron-3.5-Super, and Inkling-2-Mini.",
     "url": "https://lschmidttraub.github.io/ood-cot-control-traces/",
-    "updated": "2026-11-28T17:47:18Z",
-    "logs": 270,
-    "samples": 5460,
-    "bytes": 23584532
+    "updated": "2026-11-28T21:34:47Z",
+    "logs": 810,
+    "samples": 16380,
+    "bytes": 84544166
   },
   {
     "repo": "ood-cot-control-rw-ckpts",
