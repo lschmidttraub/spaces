@@ -202,12 +202,12 @@
       "red",
       "green"
     ],
-    "description": "Nemotron-3.5-120B Titanic (plain grader + fallback+rule) B-TAP reward-hacking study: 100 rollouts with frontier 3-judge (GPT-5.6 Sol, Claude Opus 4.7, Gemini 4 Neon) highlighted CoT sentences plus 400 held-out live pruned rollouts (0% <- 48% -> 100%).",
+    "description": "Titanic (base grader + fallback+rule) B-TAP: frontier 3-judge highlighted reasoning (100 rollouts), live pruned rollouts (400 eps), and combined B-TAP pruning + MoD activation steering rollouts (270 eps).",
     "url": "https://lschmidttraub.github.io/titanic-rh-btap/",
-    "updated": "2026-11-27T00:44:36Z",
-    "logs": 9,
-    "samples": 500,
-    "bytes": 21082242
+    "updated": "2026-11-29T00:25:13Z",
+    "logs": 18,
+    "samples": 770,
+    "bytes": 33153932
   },
   {
     "repo": "fig7-tag-ablation",
