@@ -292,5 +292,19 @@
     "logs": 52,
     "samples": 1140,
     "bytes": 4004873
+  },
+  {
+    "repo": "base14-write-ladder-traces",
+    "title": "Base-14 Write-Strength Ladder Traces",
+    "colors": [
+      "amber",
+      "blue"
+    ],
+    "description": "Write-strength / length-granularity ladder on base14_ascii (1-2 word phrases vs. 4-7 word clauses vs. strict 1-sentence vs. 1-3 sentence vs. 3-5 sentence paragraphs) at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
+    "url": "https://lschmidttraub.github.io/base14-write-ladder-traces/",
+    "updated": "2026-11-30T10:37:05Z",
+    "logs": 84,
+    "samples": 1820,
+    "bytes": 6006546
   }
 ]
