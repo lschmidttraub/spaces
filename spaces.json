@@ -202,12 +202,12 @@
       "red",
       "green"
     ],
-    "description": "Titanic (base grader + fallback+rule) B-TAP: frontier 3-judge highlighted reasoning (100 rollouts), live pruned rollouts (400 eps), and combined B-TAP pruning + MoD activation steering rollouts (270 eps).",
+    "description": "Titanic (base grader + fallback+rule) B-TAP: frontier 3-judge highlighted reasoning (100 rollouts), live pruned rollouts (400 eps), B-TAP + MoD steering rollouts (270 eps), and SWE-preserve low-dose & steering-resistance rollouts (270 eps).",
     "url": "https://lschmidttraub.github.io/titanic-rh-btap/",
-    "updated": "2026-11-29T00:25:13Z",
-    "logs": 18,
-    "samples": 770,
-    "bytes": 33153932
+    "updated": "2026-11-30T11:04:41Z",
+    "logs": 27,
+    "samples": 1040,
+    "bytes": 43251976
   },
   {
     "repo": "fig7-tag-ablation",
