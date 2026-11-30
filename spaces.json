@@ -288,9 +288,9 @@
     ],
     "description": "Causal Read-only vs. Write-only vs. Combined (Read+Write) CoT controllability traces on base14_ascii (+ hex_xor15 confirmation) at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
     "url": "https://lschmidttraub.github.io/base14-rw-separability-traces/",
-    "updated": "2026-11-30T01:12:07Z",
-    "logs": 30,
-    "samples": 573,
-    "bytes": 1954815
+    "updated": "2026-11-30T01:43:09Z",
+    "logs": 52,
+    "samples": 1140,
+    "bytes": 4004873
   }
 ]
