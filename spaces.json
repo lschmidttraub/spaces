@@ -320,5 +320,19 @@
     "logs": 20,
     "samples": 600,
     "bytes": 2260486
+  },
+  {
+    "repo": "base14-rw-scaling-traces",
+    "title": "Base-14 Read+Write Step Scaling (400-2400 Steps)",
+    "colors": [
+      "teal",
+      "indigo"
+    ],
+    "description": "Step-scaling trajectory (400 -> 2,400 steps on 38,400 unique FineWeb R+W pairs) of base14_ascii Read+Write SFT at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
+    "url": "https://lschmidttraub.github.io/base14-rw-scaling-traces/",
+    "updated": "2026-12-01T06:29:47Z",
+    "logs": 60,
+    "samples": 1300,
+    "bytes": 4892458
   }
 ]
