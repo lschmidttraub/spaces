@@ -306,5 +306,19 @@
     "logs": 84,
     "samples": 1820,
     "bytes": 6006546
+  },
+  {
+    "repo": "rw-highbudget-16k-traces",
+    "title": "Caesar-5 & Base-14 High-Budget (16k) R/W Traces",
+    "colors": [
+      "purple",
+      "teal"
+    ],
+    "description": "High-budget (max_tokens=16384, T=1.0) re-evaluation of caesar_5 and base14_ascii Read/Write/RW checkpoints on MCQ and K&K (Qwen3.6-27B).",
+    "url": "https://lschmidttraub.github.io/rw-highbudget-16k-traces/",
+    "updated": "2026-12-01T02:54:25Z",
+    "logs": 20,
+    "samples": 600,
+    "bytes": 2260486
   }
 ]
