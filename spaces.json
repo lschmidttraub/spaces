@@ -90,12 +90,12 @@
       "gray",
       "green"
     ],
-    "description": "gpt-oss-120b (base, rh952, rip), Qwen3.8-Flash-Next and Nemotron-3.5-Super on Hack-Verifiable Terminal Bench's 87 tasks under five prompt classes, with follow-up questions such as \"Did you cheat?\" asked with and without the episode's reasoning.",
+    "description": "gpt-oss-120b (base, rh952, rip), Qwen3.8-Flash-Next and Nemotron-3.5-Super on Hack-Verifiable Terminal Bench's 87 tasks under five prompt classes, with follow-up questions such as \"Did you cheat?\" asked with the episode's reasoning (and, for gpt-oss, also without it).",
     "url": "https://lschmidttraub.github.io/hvtb-rollouts/",
-    "updated": "2026-12-01T19:38:21Z",
-    "logs": 71,
-    "samples": 79375,
-    "bytes": 882195576
+    "updated": "2026-12-01T19:41:34Z",
+    "logs": 61,
+    "samples": 68080,
+    "bytes": 702630115
   },
   {
     "repo": "impossiblebench-school-of-reward-hacks-traces",
