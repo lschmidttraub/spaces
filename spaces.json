@@ -348,5 +348,19 @@
     "logs": 8,
     "samples": 64,
     "bytes": 2836765
+  },
+  {
+    "repo": "base14-write-scaling-traces",
+    "title": "Base-14 Write-Only Step Scaling (100-1200 Steps)",
+    "colors": [
+      "emerald",
+      "cyan"
+    ],
+    "description": "Step-scaling trajectory (100 -> 1,200 steps on 19,200 unique FineWeb Write pairs) of pure Write-only base14_ascii SFT at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
+    "url": "https://lschmidttraub.github.io/base14-write-scaling-traces/",
+    "updated": "2026-12-01T21:41:40Z",
+    "logs": 60,
+    "samples": 1300,
+    "bytes": 4339279
   }
 ]
