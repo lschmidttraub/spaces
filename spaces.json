@@ -404,5 +404,19 @@
     "logs": 15,
     "samples": 1823,
     "bytes": 52775568
+  },
+  {
+    "repo": "base14-semread-statetrack-traces",
+    "title": "Base-14 Encoded State-Tracking Read & Write Traces",
+    "colors": [
+      "indigo",
+      "emerald"
+    ],
+    "description": "Reformulated Semantic Read (Encoded State Tracking + FineWeb Cloze) alone vs. combined with Write (80/20 & 50/50) on base14_ascii at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
+    "url": "https://lschmidttraub.github.io/base14-semread-statetrack-traces/",
+    "updated": "2026-12-02T17:54:00Z",
+    "logs": 77,
+    "samples": 1870,
+    "bytes": 5609947
   }
 ]
