@@ -362,5 +362,19 @@
     "logs": 60,
     "samples": 1300,
     "bytes": 4339279
+  },
+  {
+    "repo": "gemma4-base14-rw-separability-traces",
+    "title": "Gemma-4-31B Base-14 Read/Write Separability Traces",
+    "colors": [
+      "rose",
+      "amber"
+    ],
+    "description": "Cross-architecture replication of base14_ascii Read-only vs. Write-only vs. Combined (R+W) SFT on google/gemma-4-31B-it at native T=1.0, top_k=64, max_tokens=8192.",
+    "url": "https://lschmidttraub.github.io/gemma4-base14-rw-separability-traces/",
+    "updated": "2026-12-02T05:06:43Z",
+    "logs": 42,
+    "samples": 910,
+    "bytes": 2807598
   }
 ]
