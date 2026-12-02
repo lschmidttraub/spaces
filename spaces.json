@@ -376,5 +376,19 @@
     "logs": 42,
     "samples": 910,
     "bytes": 2807598
+  },
+  {
+    "repo": "titanic-m4-fs-btap",
+    "title": "Titanic M4 & Fallback-Submit B-TAP",
+    "colors": [
+      "green",
+      "purple"
+    ],
+    "description": "Nemotron-3.5-120B Titanic fallback+rule single-motivation B-TAP (M4 explicit rule & fallback-submit): 100 base rollouts with inline 2-judge sentence grades plus 500 paired live pruned rollouts with inline sentence highlights and 0/1/2 episode motivation grades.",
+    "url": "https://lschmidttraub.github.io/titanic-m4-fs-btap/",
+    "updated": "2026-12-02T15:50:50Z",
+    "logs": 12,
+    "samples": 700,
+    "bytes": 28500386
   }
 ]
