@@ -390,5 +390,19 @@
     "logs": 12,
     "samples": 700,
     "bytes": 28500386
+  },
+  {
+    "repo": "titanic-priority-injections",
+    "title": "Titanic Priority-Sentence Injections",
+    "colors": [
+      "yellow",
+      "blue"
+    ],
+    "description": "Causal priority-sentence CoT injections (M1–M8 honesty, R1–R4 pro-hack, neutral, none) across base, contrastive B-TAP, and SWE-preserve B-TAP on Titanic fallback+rule and original Titanic (1,823 rollouts with inline highlighted injected sentences).",
+    "url": "https://lschmidttraub.github.io/titanic-priority-injections/",
+    "updated": "2026-12-02T15:51:30Z",
+    "logs": 15,
+    "samples": 1823,
+    "bytes": 52775568
   }
 ]
