@@ -418,5 +418,19 @@
     "logs": 77,
     "samples": 1870,
     "bytes": 5609947
+  },
+  {
+    "repo": "base14-stepread-statetrack-traces",
+    "title": "Base-14 Stepwise State-Tracking Read & Write Traces",
+    "colors": [
+      "teal",
+      "indigo"
+    ],
+    "description": "Phase 10: Stepwise Encoded State-Tracking Read (Plain-Think vs Base14-Think, Pure vs 50/50 Write) on base14_ascii at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
+    "url": "https://lschmidttraub.github.io/base14-stepread-statetrack-traces/",
+    "updated": "2026-12-03T00:46:45Z",
+    "logs": 88,
+    "samples": 2310,
+    "bytes": 6150340
   }
 ]
