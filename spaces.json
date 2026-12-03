@@ -468,11 +468,11 @@
       "blue",
       "red"
     ],
-    "description": "Updated 3-bucket 11-motivation taxonomy (DS-V4.1-Flash, score >= 7): neutral M1 (incl. former R3), Honesty M2-M7 (merged M5+M6), and R1 (score-seeking) vs R2 (task-completion) across 100 base + 699 paired live B-TAP rollouts.",
+    "description": "Updated 3-bucket 10-motivation v3 taxonomy (DS-V4.1-Flash, score >= 7): neutral M1 (incl. former R3), Honesty M2-M6 (merged M5 integrity/spirit/ML/truth; M6 fallback), and R1 (score-seeking) vs R2 (task-completion) across 100 base + 699 paired live rollouts.",
     "url": "https://lschmidttraub.github.io/titanic-m1-r1-btap/",
-    "updated": "2026-12-03T17:17:30Z",
+    "updated": "2026-12-03T17:31:57Z",
     "logs": 15,
     "samples": 799,
-    "bytes": 33255722
+    "bytes": 33256457
   }
 ]
