@@ -440,12 +440,12 @@
       "violet",
       "teal"
     ],
-    "description": "Phase 11: Cross-category stepwise StateRead vs. Write dissociation across CaesarShift (caesar_5), WordPermute (interior_rev), and PeriodicInsert (insert_every4) at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
+    "description": "Phase 11 (expanded): Cross-category stepwise StateRead vs. Write dissociation across CaesarShift (caesar_5), WordPermute (interior_rev), PeriodicInsert (insert_every4), and SyllableInsert (rovar_v) at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
     "url": "https://lschmidttraub.github.io/multicat-stepread-dissociation-traces/",
-    "updated": "2026-12-03T07:55:10Z",
-    "logs": 118,
-    "samples": 3120,
-    "bytes": 7873379
+    "updated": "2026-12-03T14:04:59Z",
+    "logs": 158,
+    "samples": 4170,
+    "bytes": 10861371
   },
   {
     "repo": "gemma4-base14-stepread-rescue-traces",
