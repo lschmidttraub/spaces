@@ -468,11 +468,11 @@
       "blue",
       "red"
     ],
-    "description": "Bidirectional M1 (eval-awareness) vs. R1 (metric instrumentalism) and combined other-motivations preserve B-TAP rollouts on Nemotron-3.5-120B (Titanic fallback+rule): 100 graded base trajectories + 699 paired live rollouts across M1, M1_pure, R1, and M4_oth.",
+    "description": "Bidirectional M1 (eval-awareness) vs. R1 (metric instrumentalism) and combined other-motivations preserve B-TAP rollouts on Nemotron-3.5-120B (Titanic fallback+rule): 100 graded base trajectories + 699 paired live rollouts re-scored with strict DeepSeek V4.1 Flash.",
     "url": "https://lschmidttraub.github.io/titanic-m1-r1-btap/",
-    "updated": "2026-12-03T15:35:47Z",
+    "updated": "2026-12-03T15:59:09Z",
     "logs": 15,
     "samples": 799,
-    "bytes": 32922204
+    "bytes": 32990492
   }
 ]
