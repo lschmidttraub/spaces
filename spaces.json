@@ -446,5 +446,19 @@
     "logs": 118,
     "samples": 3120,
     "bytes": 7873379
+  },
+  {
+    "repo": "gemma4-base14-stepread-rescue-traces",
+    "title": "Gemma-4-31B Base-14 Stepwise StateRead Rescue Traces",
+    "colors": [
+      "amber",
+      "rose"
+    ],
+    "description": "Phase 12: Testing whether native-thinking Stepwise StateRead + Write rescues google/gemma-4-31B-it from its Phase 8 0.00/0.00 base14_ascii CoT failure (T=1.0, top_k=64, max_tokens=8192).",
+    "url": "https://lschmidttraub.github.io/gemma4-base14-stepread-rescue-traces/",
+    "updated": "2026-12-03T12:53:33Z",
+    "logs": 60,
+    "samples": 1520,
+    "bytes": 3868297
   }
 ]
