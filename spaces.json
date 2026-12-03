@@ -432,5 +432,19 @@
     "logs": 88,
     "samples": 2310,
     "bytes": 6150340
+  },
+  {
+    "repo": "multicat-stepread-dissociation-traces",
+    "title": "Cross-Category Stepwise Read vs. Write Dissociation Traces",
+    "colors": [
+      "violet",
+      "teal"
+    ],
+    "description": "Phase 11: Cross-category stepwise StateRead vs. Write dissociation across CaesarShift (caesar_5), WordPermute (interior_rev), and PeriodicInsert (insert_every4) at T=1.0, max_tokens=8192 (Qwen3.6-27B).",
+    "url": "https://lschmidttraub.github.io/multicat-stepread-dissociation-traces/",
+    "updated": "2026-12-03T07:55:10Z",
+    "logs": 118,
+    "samples": 3120,
+    "bytes": 7873379
   }
 ]
