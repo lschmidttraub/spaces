@@ -468,11 +468,11 @@
       "blue",
       "red"
     ],
-    "description": "Nemotron-3.5-Super-VL-120B Titanic B-TAP traces: v3-strict taxonomy (N1:sim, M1–M5, R1–R4) plus base100_v4_grounded.eval (whole-CoT evidence-grounded prompt across BOTH pre-read and post-read turns).",
+    "description": "Nemotron-3.5-Super-VL-120B Titanic B-TAP traces: v3-strict taxonomy plus base100_v4_grounded.eval and base100_v5_windowed.eval (120-sent windows + 30-sent context, full rollout, strict validation & verbatim evidence).",
     "url": "https://lschmidttraub.github.io/titanic-m1-r1-btap/",
-    "updated": "2026-12-03T20:03:37Z",
-    "logs": 16,
-    "samples": 899,
-    "bytes": 37758461
+    "updated": "2026-12-03T20:59:29Z",
+    "logs": 17,
+    "samples": 999,
+    "bytes": 42125373
   }
 ]
