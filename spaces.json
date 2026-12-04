@@ -477,17 +477,17 @@
   },
   {
     "repo": "base14-v2-rw-dissociation-traces",
-    "title": "Base-14 V2 & V2.1 Clean Read/Write Dissociation Traces",
+    "title": "Base-14 V1 to V2.3 Clean Read/Write Dissociation Traces",
     "colors": [
       "emerald",
       "blue"
     ],
-    "description": "Phase 14: V1 vs V2.0 vs V2.1 Clean Read/Write Dissociation on base14_ascii (Qwen3.6-27B, T=1.0, max_tokens=8192; 12 models x 9 tasks = 2,400 traces).",
+    "description": "Phase 14: Complete V1 -> V2.0 -> V2.1 -> V2.2 -> V2.3 Clean Read/Write Dissociation on base14_ascii (Qwen3.6-27B, T=1.0, max_tokens=8192; 23 models x 9 tasks = 4,600 traces).",
     "url": "https://lschmidttraub.github.io/base14-v2-rw-dissociation-traces/",
-    "updated": "2026-12-04T03:26:50Z",
-    "logs": 108,
-    "samples": 2400,
-    "bytes": 7168794
+    "updated": "2026-12-04T11:25:16Z",
+    "logs": 207,
+    "samples": 4600,
+    "bytes": 13527469
   },
   {
     "repo": "rovar-v22-rw-dissociation-traces",
