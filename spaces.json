@@ -488,5 +488,19 @@
     "logs": 108,
     "samples": 2400,
     "bytes": 7168794
+  },
+  {
+    "repo": "rovar-v22-rw-dissociation-traces",
+    "title": "Rovar-V V2.2 Mode-Symmetric Read/Write Dissociation Traces",
+    "colors": [
+      "teal",
+      "emerald"
+    ],
+    "description": "Phase 14 V2.2: Mode-Symmetric Read / Write / RW Dissociation on rovar_v (SyllableInsert, Qwen3.6-27B, T=1.0, max_tokens=8192; 6 models x 9 tasks = 1,200 traces).",
+    "url": "https://lschmidttraub.github.io/rovar-v22-rw-dissociation-traces/",
+    "updated": "2026-12-04T07:44:02Z",
+    "logs": 54,
+    "samples": 1200,
+    "bytes": 4040283
   }
 ]
