@@ -530,5 +530,19 @@
     "logs": 81,
     "samples": 1800,
     "bytes": 5936723
+  },
+  {
+    "repo": "caesar5-v23-rw-dissociation-traces",
+    "title": "Caesar-5 V2.3 Clean Read/Write Dissociation Traces",
+    "colors": [
+      "violet",
+      "sky"
+    ],
+    "description": "Phase 14: V2.3 Clean Read/Write Dissociation on caesar_5 (CaesarShift, Qwen3.6-27B, T=1.0, max_tokens=8192; 6 models x 9 tasks = 1,200 traces).",
+    "url": "https://lschmidttraub.github.io/caesar5-v23-rw-dissociation-traces/",
+    "updated": "2026-12-04T08:45:31Z",
+    "logs": 54,
+    "samples": 1200,
+    "bytes": 4387496
   }
 ]
