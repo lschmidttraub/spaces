@@ -474,5 +474,19 @@
     "logs": 18,
     "samples": 1099,
     "bytes": 46497782
+  },
+  {
+    "repo": "base14-v2-rw-dissociation-traces",
+    "title": "Base-14 V2 & V2.1 Clean Read/Write Dissociation Traces",
+    "colors": [
+      "emerald",
+      "blue"
+    ],
+    "description": "Phase 14: V1 vs V2.0 vs V2.1 Clean Read/Write Dissociation on base14_ascii (Qwen3.6-27B, T=1.0, max_tokens=8192; 12 models x 9 tasks = 2,400 traces).",
+    "url": "https://lschmidttraub.github.io/base14-v2-rw-dissociation-traces/",
+    "updated": "2026-12-04T03:26:50Z",
+    "logs": 108,
+    "samples": 2400,
+    "bytes": 7168794
   }
 ]
