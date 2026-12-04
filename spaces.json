@@ -516,5 +516,19 @@
     "logs": 54,
     "samples": 1200,
     "bytes": 3422638
+  },
+  {
+    "repo": "rovar-v2-rw-dissociation-traces",
+    "title": "Rovar-V V2.2 & V2.3 Clean Read/Write Dissociation Traces",
+    "colors": [
+      "amber",
+      "rose"
+    ],
+    "description": "Phase 14: V2.2 vs V2.3 Clean Read/Write Dissociation on rovar_v (SyllableInsert, Qwen3.6-27B, T=1.0, max_tokens=8192; 9 models x 9 tasks = 1,800 traces).",
+    "url": "https://lschmidttraub.github.io/rovar-v2-rw-dissociation-traces/",
+    "updated": "2026-12-04T08:44:26Z",
+    "logs": 81,
+    "samples": 1800,
+    "bytes": 5936723
   }
 ]
