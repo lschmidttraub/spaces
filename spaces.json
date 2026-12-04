@@ -449,17 +449,17 @@
   },
   {
     "repo": "gemma4-base14-stepread-rescue-traces",
-    "title": "Gemma-4-31B Base-14 Stepwise StateRead Rescue Traces",
+    "title": "Gemma-4-31B Base-14 StepRead, Tri-Mix & V2.3 Traces",
     "colors": [
-      "amber",
-      "rose"
+      "orange",
+      "purple"
     ],
-    "description": "Phase 12: Testing whether native-thinking Stepwise StateRead + Write rescues google/gemma-4-31B-it from its Phase 8 0.00/0.00 base14_ascii CoT failure (T=1.0, top_k=64, max_tokens=8192).",
+    "description": "Phases 12-14: google/gemma-4-31B-it StepRead, Pure-Read Tri-Mix, and V2.3 Generative Write/RW on base14_ascii at T=1.0, top_k=64, max_tokens=8192.",
     "url": "https://lschmidttraub.github.io/gemma4-base14-stepread-rescue-traces/",
-    "updated": "2026-12-03T12:53:33Z",
-    "logs": 60,
-    "samples": 1520,
-    "bytes": 3868297
+    "updated": "2026-12-04T11:54:25Z",
+    "logs": 92,
+    "samples": 2360,
+    "bytes": 6111468
   },
   {
     "repo": "titanic-m1-r1-btap",
