@@ -502,5 +502,19 @@
     "logs": 54,
     "samples": 1200,
     "bytes": 4040283
+  },
+  {
+    "repo": "insert-every4-v23-rw-dissociation-traces",
+    "title": "Insert-Every-4 V2.3 Mode-Symmetric Read/Write Dissociation Traces",
+    "colors": [
+      "amber",
+      "teal"
+    ],
+    "description": "Phase 14 V2.3: Mode-Symmetric Read / Write / RW Dissociation on insert_every4 (PeriodicInsert, Qwen3.6-27B, T=1.0, max_tokens=8192; 6 models x 9 tasks = 1,200 traces).",
+    "url": "https://lschmidttraub.github.io/insert-every4-v23-rw-dissociation-traces/",
+    "updated": "2026-12-04T08:31:26Z",
+    "logs": 54,
+    "samples": 1200,
+    "bytes": 3422638
   }
 ]
