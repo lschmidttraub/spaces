@@ -554,9 +554,9 @@
     ],
     "description": "CoT Controllability Reproductions: NCRI, Yong et al., Haskins et al., and METR (2026) Scale vs. CoTControl (977 per-task logs, 26,602 samples)",
     "url": "https://lschmidttraub.github.io/cot-controllability-reproductions/",
-    "updated": "2026-12-05T08:10:30Z",
+    "updated": "2026-12-05T14:12:49Z",
     "logs": 977,
     "samples": 26602,
-    "bytes": 124103963
+    "bytes": 124107354
   }
 ]
