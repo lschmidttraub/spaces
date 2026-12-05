@@ -552,11 +552,11 @@
       "blue",
       "indigo"
     ],
-    "description": "CoT Controllability Reproductions: NCRI, Haskins et al., and METR (2026) Scale vs. CoTControl (815 per-task logs, 16,396 samples)",
+    "description": "CoT Controllability Reproductions: NCRI, Haskins et al., METR (2026), and GLM-5/5.1/5.2 (869 per-task logs, 52,870 samples)",
     "url": "https://lschmidttraub.github.io/cot-controllability-reproductions/",
-    "updated": "2026-12-05T16:16:27Z",
-    "logs": 815,
-    "samples": 16396,
-    "bytes": 90100542
+    "updated": "2026-12-05T20:29:09Z",
+    "logs": 869,
+    "samples": 52870,
+    "bytes": 328821380
   }
 ]
