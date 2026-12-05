@@ -552,11 +552,11 @@
       "blue",
       "indigo"
     ],
-    "description": "CoT controllability reproduction traces across NCRI (29 models x native & UK AISI p.37), Yong et al. Fig 4 (gpt-oss-20b high & low effort x orig, native, custom_ex), Haskins et al. Fig 6 (7 models x native), and Van Deventer et al. Fig 7 (12 models x 8 controls x orig & per-model native prompt).",
+    "description": "CoT Controllability Reproductions: NCRI, Yong et al., Haskins et al., and METR (2026) Scale vs. CoTControl (977 per-task logs, 26,602 samples)",
     "url": "https://lschmidttraub.github.io/cot-controllability-reproductions/",
-    "updated": "2026-12-05T05:27:52Z",
-    "logs": 1017,
-    "samples": 51178,
-    "bytes": 166966394
+    "updated": "2026-12-05T08:10:30Z",
+    "logs": 977,
+    "samples": 26602,
+    "bytes": 124103963
   }
 ]
