@@ -552,11 +552,11 @@
       "blue",
       "indigo"
     ],
-    "description": "CoT controllability reproduction traces (Round-2 QA-verified, per prompt style / model / task, with truncated flag & token usage) across NCRI (29 models x native & UK AISI p.37 + Qwen3.5-27B orig), Yong et al. Fig 4 (all high & low effort x orig, native, custom_ex under yong/), and Haskins et al. Fig 6 (7 models x exact orig & symmetric native).",
+    "description": "CoT controllability reproduction traces across NCRI (29 models x native & UK AISI p.37), Yong et al. Fig 4 (gpt-oss-20b high & low effort x orig, native, custom_ex), Haskins et al. Fig 6 (7 models x native), and Van Deventer et al. Fig 7 (12 models x 8 controls x orig & per-model native prompt).",
     "url": "https://lschmidttraub.github.io/cot-controllability-reproductions/",
-    "updated": "2026-12-05T04:15:41Z",
-    "logs": 833,
-    "samples": 23578,
-    "bytes": 102894435
+    "updated": "2026-12-05T05:27:52Z",
+    "logs": 1017,
+    "samples": 51178,
+    "bytes": 166966394
   }
 ]
