@@ -552,12 +552,12 @@
       "blue",
       "indigo"
     ],
-    "description": "CoT Controllability Reproductions: NCRI (29 models) and Haskins et al. Fig 6 (671 per-task logs, 13,372 samples)",
+    "description": "CoT Controllability Reproductions: NCRI (29 models), Haskins et al. Fig 6, and GLM-5/5.1/5.2 (uk_aisi & ncri_native; 725 per-task logs, 49,846 samples)",
     "url": "https://lschmidttraub.github.io/cot-controllability-reproductions/",
-    "updated": "2026-12-05T22:32:40Z",
+    "updated": "2026-12-07T21:52:08Z",
     "logs": 725,
     "samples": 49846,
-    "bytes": 307610979
+    "bytes": 282445972
   },
   {
     "repo": "titanic-v6-btap-asymmetries",
