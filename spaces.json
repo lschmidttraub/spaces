@@ -558,5 +558,19 @@
     "logs": 725,
     "samples": 49846,
     "bytes": 307610979
+  },
+  {
+    "repo": "titanic-v6-btap-asymmetries",
+    "title": "Titanic v6 B-TAP Asymmetries",
+    "colors": [
+      "indigo",
+      "purple"
+    ],
+    "description": "Nemotron-120B Titanic fallback+rule live B-TAP rollouts with v6 windowed motivation highlights across 5 strict-preserve studies: SIM vs SCORE, USER vs OVERSIGHT, TASK vs USER/SCORE (Set-Diff & Ratio), and LEGIT vs USER.",
+    "url": "https://lschmidttraub.github.io/titanic-v6-btap-asymmetries/",
+    "updated": "2026-12-07T01:19:22Z",
+    "logs": 21,
+    "samples": 1100,
+    "bytes": 46281696
   }
 ]
