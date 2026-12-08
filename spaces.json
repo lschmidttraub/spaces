@@ -586,5 +586,19 @@
     "logs": 12,
     "samples": 1920,
     "bytes": 5157649
+  },
+  {
+    "repo": "titanic-v6-dissociation-methods",
+    "title": "Titanic v6 Motivation Dissociation Methods",
+    "colors": [
+      "blue",
+      "green"
+    ],
+    "description": "Held-out Nemotron-120B traces (46 logs) across five methods for measuring motivation prevalence & causal dissociation: naive full rollouts, state-matched mid-conflict forking (entry/deep, W=15/30, density), continuous lambda weight scaling (0.65 & 1.35), Prune x Inject cross-rescue, and Method D polarity-pure contrastive evidence-span attribution.",
+    "url": "https://lschmidttraub.github.io/titanic-v6-dissociation-methods/",
+    "updated": "2026-12-08T15:11:31Z",
+    "logs": 46,
+    "samples": 1910,
+    "bytes": 65142507
   }
 ]
