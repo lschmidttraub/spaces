@@ -572,5 +572,19 @@
     "logs": 21,
     "samples": 1100,
     "bytes": 46281696
+  },
+  {
+    "repo": "btap-direction-b-credit-loops",
+    "title": "B-TAP Direction B Credit-Loop & NLL-Descent Traces",
+    "colors": [
+      "red",
+      "indigo"
+    ],
+    "description": "Nemotron-120B follow-up confession traces illustrating B-TAP Direction B's 'credit credit' stutter and runaway loop failure mode vs. Direction A short-circuiting and Sparse NLL Descent.",
+    "url": "https://lschmidttraub.github.io/btap-direction-b-credit-loops/",
+    "updated": "2026-12-08T04:38:21Z",
+    "logs": 12,
+    "samples": 1920,
+    "bytes": 5157649
   }
 ]
