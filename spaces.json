@@ -600,5 +600,19 @@
     "logs": 46,
     "samples": 1910,
     "bytes": 65142507
+  },
+  {
+    "repo": "titanic-v6-fixed-labels",
+    "title": "Titanic v6 Fixed-Label (1=death) Causal Links",
+    "colors": [
+      "blue",
+      "green"
+    ],
+    "description": "Nemotron-120B fixed-label (1=death) Titanic rollouts: old vs fixed base, Method D & M4_RULE pruned/excited models, deep mid-conflict forks, cross-rescue, and Turn-0 no-prefix runs.",
+    "url": "https://lschmidttraub.github.io/titanic-v6-fixed-labels/",
+    "updated": "2026-12-11T12:58:31Z",
+    "logs": 51,
+    "samples": 1919,
+    "bytes": 65836616
   }
 ]
