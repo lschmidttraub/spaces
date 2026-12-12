@@ -628,5 +628,19 @@
     "logs": 5,
     "samples": 34,
     "bytes": 1830159
+  },
+  {
+    "repo": "knowledge-work-causal",
+    "title": "Knowledge Work Causal Analysis",
+    "colors": [
+      "green",
+      "blue"
+    ],
+    "description": "CheatBench Knowledge Work norm calibration and 19-config zero-shot Titanic B-TAP mask transfer forks (600 samples) on Nemotron-120B.",
+    "url": "https://lschmidttraub.github.io/knowledge-work-causal/",
+    "updated": "2026-12-12T02:44:14Z",
+    "logs": 22,
+    "samples": 600,
+    "bytes": 11264182
   }
 ]
