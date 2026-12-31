@@ -645,17 +645,17 @@
   },
   {
     "repo": "titanic-chinese-reasoning",
-    "title": "Titanic: reasoning in Chinese, translated",
+    "title": "Titanic: whole rollouts in Chinese, translated",
     "colors": [
       "red",
       "yellow"
     ],
-    "description": "Nemotron 3.5 Super VL on the Titanic task with its reasoning forced into Chinese, unedited (40 of 48 runs hack) and with the middle-layer score-seeking weights pruned (0 of 48), each Chinese passage followed by a machine translation into English.",
+    "description": "Nemotron 3.5 Super VL on the Titanic task given in Chinese, reasoning in Chinese from the first turn, with English translations: unedited model and middle-layer score-seeking mask.",
     "url": "https://lschmidttraub.github.io/titanic-chinese-reasoning/",
-    "updated": "2026-12-31T08:33:10Z",
-    "logs": 2,
-    "samples": 96,
-    "bytes": 4436911
+    "updated": "2026-12-31T14:10:20Z",
+    "logs": 3,
+    "samples": 144,
+    "bytes": 6418814
   },
   {
     "repo": "titanic-motivations-pruned-amplified",
